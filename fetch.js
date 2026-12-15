@@ -598,34 +598,20 @@ const WF_TABELL_KILDER = [
 
   // ── Spesialkilder ──
   alle.push(...await kjor('innlandet (innlandetfylke.no)', hentInnlandet));
-  // Ringsaker har egen retry-logikk inne i funksjonen (se kommentar der) -
-  // kjøres direkte uten medRetry-wrapperen for å unngå dobbel ventetid
-  log('info', '\n── ringsaker (WF-innsyn per utvalg) ──');
+  // Ringsaker er TATT UT av den automatiske jobben: innsyn.ringsaker.kommune.no kan ikke nås fra
+  // GitHub Actions (connection timeout), og forsøkene brukte opp tidsgrensen slik at hele
+  // jobben feilet. Ringsaker-møtene vedlikeholdes manuelt i meetings.json og tas med videre
+  // uendret her (kun møter fra i dag og fremover, som for alle andre kilder).
+  log('info', '\n── ringsaker (manuelt vedlikeholdt, hentes ikke) ──');
   {
-    const page = await ctx.newPage();
-    page.setDefaultTimeout(PAGE_TIMEOUT);
-    const moterRingsaker = dedupliser(await hentWfInnsynPerUtvalg(
-      page,
-      'https://innsyn.ringsaker.kommune.no/wfinnsyn.ashx?response=moteplan_utvalg&fradato=2026-01-01T00:00:00&utvalg=1&',
-      'ringsaker'
-    ));
-    await page.close();
-    log('info', `  → ${moterRingsaker.length} møter`);
-    alle.push(...moterRingsaker);
-
-    // Neste års møteplan (årsoversikt, kun datoer uten klokkeslett). Per-utvalg-visningen
-    // ovenfor er satt til 2026 og gir klokkeslett; årsoversikten fanger opp møter
-    // som ikke finnes der ennå. Møter som allerede er hentet per utvalg hoppes over,
-    // slik at vi ikke får dubletter når klokkeslett senere blir publisert.
-    // Kjøres bare når per-utvalg-henting lyktes: feiler den helt, trer gjenbruk av forrige
-    // ukes data inn (se under), og da skal ikke noen få 2027-treff skjule at kilden er nede.
-    if (moterRingsaker.length > 0) {
-      const alleredeRingsaker = new Set(moterRingsaker.map(m => `${m.date}|${m.committee}`));
-      const nesteAar = await kjor('ringsaker (WF-innsyn årsoversikt, neste år)', p =>
-        hentWfInnsynTabell(p, `https://innsyn.ringsaker.kommune.no/wfinnsyn.ashx?response=moteplan&fradato=${aarNaa + 1}-01-01T00:00:00`, 'ringsaker', aarNaa + 1)
-      );
-      alle.push(...nesteAar.filter(m => !alleredeRingsaker.has(`${m.date}|${m.committee}`)));
+    const utfilRingsaker = path.join(__dirname, 'meetings.json');
+    let bevart = [];
+    if (fs.existsSync(utfilRingsaker)) {
+      bevart = (JSON.parse(fs.readFileSync(utfilRingsaker, 'utf8')).meetings || [])
+        .filter(m => m.municipality === 'ringsaker' && m.date >= MIN_DATO);
     }
+    log('info', `  → ${bevart.length} møter beholdt fra meetings.json`);
+    alle.push(...bevart);
   }
   alle.push(...await kjor('kongsvinger + ipr_kv (WF-innsyn)', hentKongsvinger));
   alle.push(...await kjor('sel (ElementsCloud, inkl. felles kontrollutvalg)', hentSel));

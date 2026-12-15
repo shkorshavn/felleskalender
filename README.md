@@ -57,7 +57,7 @@ passerer, og øker igjen når kommunene publiserer nye).
 | **BK-innsyn** | Gjøvik, Østre Toten, Søndre Land, Nordre Land, Elverum, Eidskog, Nord-Aurdal, Sør-Aurdal, Vang, Etnedal, Øystre Slidre, Alvdal, Folldal, Rendalen, Tolga, Ringebu, Sør-Fron, Nord-Fron | `hentBkInnsyn()` — kort med klasse `.bc-content-teaser--innsyn-mote` |
 | **ElementsCloud** | Vestre Toten, Hamar, Løten, Stange, Gausdal, Øyer, Lillehammer, Dovre, Lesja, Lom, Skjåk, Vågå, Sel, Engerdal, Stor-Elvdal, Trysil, Åmot | `hentElementsCloud()` — navigerer måned for måned, leser `aria-label` |
 | **WF-innsyn (tabell)** | Sør-Odal, Åsnes, Grue, Nord-Odal, Vestre Slidre | `hentWfInnsynTabell()` — årsoversikt med utvalg i rader |
-| **WF-innsyn (per utvalg)** | Ringsaker | `hentWfInnsynPerUtvalg()` — henter hvert utvalg separat |
+| **Manuelt vedlikeholdt** | Ringsaker | Hentes ikke automatisk: `innsyn.ringsaker.kommune.no` er ikke tilgjengelig fra GitHub Actions. Møtene ligger i `meetings.json` og tas med uendret av `fetch.js`; legg inn nye møter (dato, klokkeslett, utvalg) manuelt, f.eks. fra `moteplan_utvalg` på Ringsakers innsyn. `hentWfInnsynPerUtvalg()` er beholdt for lokal kjøring. |
 | **Digdem (GraphQL/React)** | Våler | `hentValer()` — leser Apollo Client-cachen direkte etter sidelast, siden introspection er blokkert |
 | **innlandetfylke.no** | Innlandet FK | `hentInnlandet()` — egen kortstruktur |
 | **Faste møteplaner** | Sør-Østerdal IPR, Valdres IPR | Hardkodede datoer — disse kildene publiserer ikke i maskinlesbart format og må oppdateres manuelt i `fetch.js` når ny møteplan vedtas |
