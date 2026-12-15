@@ -8000,7 +8000,7 @@
     },
     {
       "date": "2027-01-13",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for omsorg",
       "category": "utvalg",
@@ -8008,7 +8008,7 @@
     },
     {
       "date": "2027-01-13",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for oppvekst",
       "category": "utvalg",
@@ -8016,7 +8016,7 @@
     },
     {
       "date": "2027-01-18",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8024,7 +8024,7 @@
     },
     {
       "date": "2027-01-18",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
@@ -8040,7 +8040,7 @@
     },
     {
       "date": "2027-01-20",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8048,7 +8048,7 @@
     },
     {
       "date": "2027-01-20",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Landbruksutvalget",
       "category": "andre",
@@ -8056,7 +8056,7 @@
     },
     {
       "date": "2027-01-20",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8064,7 +8064,7 @@
     },
     {
       "date": "2027-01-25",
-      "time": "",
+      "time": "09:30",
       "municipality": "ringsaker",
       "committee": "Ungdomsrådet",
       "category": "andre",
@@ -8080,7 +8080,7 @@
     },
     {
       "date": "2027-01-27",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8088,7 +8088,7 @@
     },
     {
       "date": "2027-01-27",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8096,7 +8096,7 @@
     },
     {
       "date": "2027-02-01",
-      "time": "",
+      "time": "08:00",
       "municipality": "ringsaker",
       "committee": "Klagenemnda",
       "category": "utvalg",
@@ -8104,7 +8104,7 @@
     },
     {
       "date": "2027-02-01",
-      "time": "",
+      "time": "08:00",
       "municipality": "ringsaker",
       "committee": "Klagenemnda for eiendomsskattetakstsaker",
       "category": "utvalg",
@@ -8117,14 +8117,6 @@
       "committee": "Fylkesutvalget",
       "category": "fsk",
       "day": "Tirsdag"
-    },
-    {
-      "date": "2027-02-03",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Kommunestyret",
-      "category": "kst",
-      "day": "Onsdag"
     },
     {
       "date": "2027-02-03",
@@ -8143,8 +8135,16 @@
       "day": "Onsdag"
     },
     {
+      "date": "2027-02-03",
+      "time": "11:00",
+      "municipality": "ringsaker",
+      "committee": "Kommunestyret",
+      "category": "kst",
+      "day": "Onsdag"
+    },
+    {
       "date": "2027-02-09",
-      "time": "",
+      "time": "09:00",
       "municipality": "ringsaker",
       "committee": "Kontrollutvalget",
       "category": "andre",
@@ -8152,7 +8152,7 @@
     },
     {
       "date": "2027-02-10",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for omsorg",
       "category": "utvalg",
@@ -8160,7 +8160,7 @@
     },
     {
       "date": "2027-02-10",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for oppvekst",
       "category": "utvalg",
@@ -8168,7 +8168,7 @@
     },
     {
       "date": "2027-02-15",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8176,7 +8176,7 @@
     },
     {
       "date": "2027-02-15",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
@@ -8184,7 +8184,7 @@
     },
     {
       "date": "2027-02-17",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8192,7 +8192,7 @@
     },
     {
       "date": "2027-02-17",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Landbruksutvalget",
       "category": "andre",
@@ -8200,7 +8200,7 @@
     },
     {
       "date": "2027-02-17",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8224,7 +8224,7 @@
     },
     {
       "date": "2027-03-03",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for omsorg",
       "category": "utvalg",
@@ -8232,7 +8232,7 @@
     },
     {
       "date": "2027-03-03",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for oppvekst",
       "category": "utvalg",
@@ -8240,7 +8240,7 @@
     },
     {
       "date": "2027-03-09",
-      "time": "",
+      "time": "09:00",
       "municipality": "ringsaker",
       "committee": "Kontrollutvalget",
       "category": "andre",
@@ -8248,35 +8248,11 @@
     },
     {
       "date": "2027-03-09",
-      "time": "",
+      "time": "09:30",
       "municipality": "ringsaker",
       "committee": "Ungdomsrådet",
       "category": "andre",
       "day": "Tirsdag"
-    },
-    {
-      "date": "2027-03-10",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Formannskapet",
-      "category": "fsk",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-03-10",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Landbruksutvalget",
-      "category": "andre",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-03-10",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Planutvalget",
-      "category": "andre",
-      "day": "Onsdag"
     },
     {
       "date": "2027-03-10",
@@ -8295,8 +8271,32 @@
       "day": "Onsdag"
     },
     {
+      "date": "2027-03-10",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Formannskapet",
+      "category": "fsk",
+      "day": "Onsdag"
+    },
+    {
+      "date": "2027-03-10",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Landbruksutvalget",
+      "category": "andre",
+      "day": "Onsdag"
+    },
+    {
+      "date": "2027-03-10",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Planutvalget",
+      "category": "andre",
+      "day": "Onsdag"
+    },
+    {
       "date": "2027-03-15",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8304,7 +8304,7 @@
     },
     {
       "date": "2027-03-15",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
@@ -8320,7 +8320,7 @@
     },
     {
       "date": "2027-03-17",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Kommunestyret",
       "category": "kst",
@@ -8336,7 +8336,7 @@
     },
     {
       "date": "2027-03-31",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8344,7 +8344,7 @@
     },
     {
       "date": "2027-03-31",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8352,7 +8352,7 @@
     },
     {
       "date": "2027-04-07",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8360,7 +8360,7 @@
     },
     {
       "date": "2027-04-07",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8368,7 +8368,7 @@
     },
     {
       "date": "2027-04-12",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8376,19 +8376,11 @@
     },
     {
       "date": "2027-04-12",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
       "day": "Mandag"
-    },
-    {
-      "date": "2027-04-14",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Kommunestyret",
-      "category": "kst",
-      "day": "Onsdag"
     },
     {
       "date": "2027-04-14",
@@ -8407,6 +8399,14 @@
       "day": "Onsdag"
     },
     {
+      "date": "2027-04-14",
+      "time": "11:00",
+      "municipality": "ringsaker",
+      "committee": "Kommunestyret",
+      "category": "kst",
+      "day": "Onsdag"
+    },
+    {
       "date": "2027-04-20",
       "time": "12:00",
       "municipality": "innlandet",
@@ -8416,7 +8416,7 @@
     },
     {
       "date": "2027-04-21",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8424,7 +8424,7 @@
     },
     {
       "date": "2027-04-21",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Landbruksutvalget",
       "category": "andre",
@@ -8432,7 +8432,7 @@
     },
     {
       "date": "2027-04-21",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8440,7 +8440,7 @@
     },
     {
       "date": "2027-04-27",
-      "time": "",
+      "time": "09:00",
       "municipality": "ringsaker",
       "committee": "Kontrollutvalget",
       "category": "andre",
@@ -8456,7 +8456,7 @@
     },
     {
       "date": "2027-04-28",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for omsorg",
       "category": "utvalg",
@@ -8464,7 +8464,7 @@
     },
     {
       "date": "2027-04-28",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for oppvekst",
       "category": "utvalg",
@@ -8472,7 +8472,7 @@
     },
     {
       "date": "2027-05-05",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8480,7 +8480,7 @@
     },
     {
       "date": "2027-05-05",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8488,7 +8488,7 @@
     },
     {
       "date": "2027-05-10",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8496,7 +8496,7 @@
     },
     {
       "date": "2027-05-10",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
@@ -8512,7 +8512,7 @@
     },
     {
       "date": "2027-05-12",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Kommunestyret",
       "category": "kst",
@@ -8520,7 +8520,7 @@
     },
     {
       "date": "2027-05-19",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8528,7 +8528,7 @@
     },
     {
       "date": "2027-05-19",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Landbruksutvalget",
       "category": "andre",
@@ -8536,7 +8536,7 @@
     },
     {
       "date": "2027-05-19",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8552,26 +8552,10 @@
     },
     {
       "date": "2027-05-26",
-      "time": "",
+      "time": "09:30",
       "municipality": "ringsaker",
       "committee": "Ungdomsrådet",
       "category": "andre",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-05-26",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Utvalg for omsorg",
-      "category": "utvalg",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-05-26",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Utvalg for oppvekst",
-      "category": "utvalg",
       "day": "Onsdag"
     },
     {
@@ -8591,6 +8575,22 @@
       "day": "Onsdag"
     },
     {
+      "date": "2027-05-26",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Utvalg for omsorg",
+      "category": "utvalg",
+      "day": "Onsdag"
+    },
+    {
+      "date": "2027-05-26",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Utvalg for oppvekst",
+      "category": "utvalg",
+      "day": "Onsdag"
+    },
+    {
       "date": "2027-06-01",
       "time": "16:00",
       "municipality": "hamar",
@@ -8600,7 +8600,7 @@
     },
     {
       "date": "2027-06-02",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8608,7 +8608,7 @@
     },
     {
       "date": "2027-06-02",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8616,7 +8616,7 @@
     },
     {
       "date": "2027-06-07",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8624,7 +8624,7 @@
     },
     {
       "date": "2027-06-07",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
@@ -8640,7 +8640,7 @@
     },
     {
       "date": "2027-06-09",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Kommunestyret",
       "category": "kst",
@@ -8648,7 +8648,7 @@
     },
     {
       "date": "2027-06-15",
-      "time": "",
+      "time": "09:00",
       "municipality": "ringsaker",
       "committee": "Kontrollutvalget",
       "category": "andre",
@@ -8656,7 +8656,7 @@
     },
     {
       "date": "2027-06-16",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8664,7 +8664,7 @@
     },
     {
       "date": "2027-06-16",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Landbruksutvalget",
       "category": "andre",
@@ -8672,7 +8672,7 @@
     },
     {
       "date": "2027-06-16",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8704,7 +8704,7 @@
     },
     {
       "date": "2027-08-25",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8712,7 +8712,7 @@
     },
     {
       "date": "2027-08-25",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Landbruksutvalget",
       "category": "andre",
@@ -8720,7 +8720,7 @@
     },
     {
       "date": "2027-08-25",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8728,7 +8728,7 @@
     },
     {
       "date": "2027-08-31",
-      "time": "",
+      "time": "09:00",
       "municipality": "ringsaker",
       "committee": "Kontrollutvalget",
       "category": "andre",
@@ -8744,22 +8744,6 @@
     },
     {
       "date": "2027-09-01",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Utvalg for omsorg",
-      "category": "utvalg",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-09-01",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Utvalg for oppvekst",
-      "category": "utvalg",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-09-01",
       "time": "10:00",
       "municipality": "innlandet",
       "committee": "Hovedutvalg for kultur",
@@ -8767,8 +8751,24 @@
       "day": "Onsdag"
     },
     {
+      "date": "2027-09-01",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Utvalg for omsorg",
+      "category": "utvalg",
+      "day": "Onsdag"
+    },
+    {
+      "date": "2027-09-01",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Utvalg for oppvekst",
+      "category": "utvalg",
+      "day": "Onsdag"
+    },
+    {
       "date": "2027-09-06",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8776,7 +8776,7 @@
     },
     {
       "date": "2027-09-06",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
@@ -8784,7 +8784,7 @@
     },
     {
       "date": "2027-09-08",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8792,7 +8792,7 @@
     },
     {
       "date": "2027-09-08",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Landbruksutvalget",
       "category": "andre",
@@ -8800,7 +8800,7 @@
     },
     {
       "date": "2027-09-08",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8808,7 +8808,7 @@
     },
     {
       "date": "2027-09-13",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8816,7 +8816,7 @@
     },
     {
       "date": "2027-09-13",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
@@ -8832,7 +8832,7 @@
     },
     {
       "date": "2027-09-15",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8840,7 +8840,7 @@
     },
     {
       "date": "2027-09-15",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -8848,7 +8848,7 @@
     },
     {
       "date": "2027-09-22",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Kommunestyret",
       "category": "kst",
@@ -8856,7 +8856,7 @@
     },
     {
       "date": "2027-09-28",
-      "time": "",
+      "time": "09:00",
       "municipality": "ringsaker",
       "committee": "Kontrollutvalget",
       "category": "andre",
@@ -8872,7 +8872,7 @@
     },
     {
       "date": "2027-09-29",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for omsorg",
       "category": "utvalg",
@@ -8880,7 +8880,7 @@
     },
     {
       "date": "2027-09-29",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for oppvekst",
       "category": "utvalg",
@@ -8888,7 +8888,7 @@
     },
     {
       "date": "2027-10-04",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8896,35 +8896,11 @@
     },
     {
       "date": "2027-10-04",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
       "day": "Mandag"
-    },
-    {
-      "date": "2027-10-06",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Formannskapet",
-      "category": "fsk",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-10-06",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Landbruksutvalget",
-      "category": "andre",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-10-06",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Planutvalget",
-      "category": "andre",
-      "day": "Onsdag"
     },
     {
       "date": "2027-10-06",
@@ -8943,6 +8919,30 @@
       "day": "Onsdag"
     },
     {
+      "date": "2027-10-06",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Formannskapet",
+      "category": "fsk",
+      "day": "Onsdag"
+    },
+    {
+      "date": "2027-10-06",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Landbruksutvalget",
+      "category": "andre",
+      "day": "Onsdag"
+    },
+    {
+      "date": "2027-10-06",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Planutvalget",
+      "category": "andre",
+      "day": "Onsdag"
+    },
+    {
       "date": "2027-10-19",
       "time": "12:00",
       "municipality": "innlandet",
@@ -8952,7 +8952,7 @@
     },
     {
       "date": "2027-10-27",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Kommunestyret",
       "category": "kst",
@@ -8960,7 +8960,7 @@
     },
     {
       "date": "2027-11-01",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -8968,7 +8968,7 @@
     },
     {
       "date": "2027-11-01",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
@@ -8976,7 +8976,7 @@
     },
     {
       "date": "2027-11-03",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -8984,7 +8984,7 @@
     },
     {
       "date": "2027-11-03",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Landbruksutvalget",
       "category": "andre",
@@ -8992,7 +8992,7 @@
     },
     {
       "date": "2027-11-03",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -9008,22 +9008,6 @@
     },
     {
       "date": "2027-11-10",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Formannskapet",
-      "category": "fsk",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-11-10",
-      "time": "",
-      "municipality": "ringsaker",
-      "committee": "Planutvalget",
-      "category": "andre",
-      "day": "Onsdag"
-    },
-    {
-      "date": "2027-11-10",
       "time": "10:00",
       "municipality": "innlandet",
       "committee": "Hovedutvalg for kultur",
@@ -9039,6 +9023,22 @@
       "day": "Onsdag"
     },
     {
+      "date": "2027-11-10",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Formannskapet",
+      "category": "fsk",
+      "day": "Onsdag"
+    },
+    {
+      "date": "2027-11-10",
+      "time": "13:00",
+      "municipality": "ringsaker",
+      "committee": "Planutvalget",
+      "category": "andre",
+      "day": "Onsdag"
+    },
+    {
       "date": "2027-11-16",
       "time": "12:00",
       "municipality": "innlandet",
@@ -9048,7 +9048,7 @@
     },
     {
       "date": "2027-11-17",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Kommunestyret",
       "category": "kst",
@@ -9056,7 +9056,7 @@
     },
     {
       "date": "2027-11-24",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for omsorg",
       "category": "utvalg",
@@ -9064,7 +9064,7 @@
     },
     {
       "date": "2027-11-24",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Utvalg for oppvekst",
       "category": "utvalg",
@@ -9080,7 +9080,7 @@
     },
     {
       "date": "2027-12-01",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Formannskapet",
       "category": "fsk",
@@ -9088,7 +9088,7 @@
     },
     {
       "date": "2027-12-01",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Landbruksutvalget",
       "category": "andre",
@@ -9096,7 +9096,7 @@
     },
     {
       "date": "2027-12-01",
-      "time": "",
+      "time": "13:00",
       "municipality": "ringsaker",
       "committee": "Planutvalget",
       "category": "andre",
@@ -9104,7 +9104,7 @@
     },
     {
       "date": "2027-12-06",
-      "time": "",
+      "time": "10:00",
       "municipality": "ringsaker",
       "committee": "Eldrerådet",
       "category": "andre",
@@ -9112,7 +9112,7 @@
     },
     {
       "date": "2027-12-06",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Råd for personer med funksjonsnedsettelse",
       "category": "andre",
@@ -9120,7 +9120,7 @@
     },
     {
       "date": "2027-12-07",
-      "time": "",
+      "time": "09:00",
       "municipality": "ringsaker",
       "committee": "Kontrollutvalget",
       "category": "andre",
@@ -9144,7 +9144,7 @@
     },
     {
       "date": "2027-12-15",
-      "time": "",
+      "time": "11:00",
       "municipality": "ringsaker",
       "committee": "Kommunestyret",
       "category": "kst",
