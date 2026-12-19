@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2027-01-28",
+    "time": "18:00",
+    "municipality": "tolga",
+    "committee": "Valgstyret",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "15:00",
+    "municipality": "tolga",
+    "committee": "Inkluderingsutvalg Tolga",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-17",
+    "time": "08:30",
+    "municipality": "tolga",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Onsdag"
+  }
+]

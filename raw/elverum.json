@@ -1,317 +1,562 @@
 [
   {
-    "date": "2026-09-08",
-    "time": "09:40",
-    "municipality": "elverum",
-    "committee": "Sakkyndig takstnemnd for eiendomsskatt",
-    "category": "utvalg"
-  },
-  {
-    "date": "2026-09-08",
-    "time": "18:00",
-    "municipality": "elverum",
-    "committee": "Kommunestyrekomité for utdanning",
-    "category": "kst"
-  },
-  {
-    "date": "2026-09-09",
+    "date": "2027-01-13",
     "time": "09:00",
     "municipality": "elverum",
     "committee": "Kommunestyrekomité for plan og eiendom",
-    "category": "kst"
+    "category": "kst",
+    "day": "Onsdag"
   },
   {
-    "date": "2026-09-11",
-    "time": "09:00",
-    "municipality": "elverum",
-    "committee": "Kontrollutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-09-15",
-    "time": "13:00",
-    "municipality": "elverum",
-    "committee": "Rådet for personer med funksjonsnedsettelser",
-    "category": "andre"
-  },
-  {
-    "date": "2026-09-16",
-    "time": "09:00",
-    "municipality": "elverum",
-    "committee": "Formannskapet",
-    "category": "fsk"
-  },
-  {
-    "date": "2026-09-18",
-    "time": "12:00",
-    "municipality": "elverum",
-    "committee": "Kommunestyrekomité for vekst og utvikling",
-    "category": "kst"
-  },
-  {
-    "date": "2026-09-18",
-    "time": "14:00",
-    "municipality": "elverum",
-    "committee": "Elverum trafikksikkerhetsutvalg",
-    "category": "andre"
-  },
-  {
-    "date": "2026-09-23",
-    "time": "09:00",
-    "municipality": "elverum",
-    "committee": "Ungdomsrådet",
-    "category": "andre"
-  },
-  {
-    "date": "2026-09-23",
-    "time": "19:00",
-    "municipality": "elverum",
-    "committee": "Kommunestyret",
-    "category": "kst"
-  },
-  {
-    "date": "2026-09-30",
-    "time": "08:30",
-    "municipality": "elverum",
-    "committee": "Administrasjonsutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-09-30",
-    "time": "09:30",
-    "municipality": "elverum",
-    "committee": "Formannskapet",
-    "category": "fsk"
-  },
-  {
-    "date": "2026-10-13",
-    "time": "08:00",
-    "municipality": "elverum",
-    "committee": "Viltfaglig utvalg",
-    "category": "utvalg"
-  },
-  {
-    "date": "2026-10-13",
-    "time": "13:00",
-    "municipality": "elverum",
-    "committee": "Rådet for personer med funksjonsnedsettelser",
-    "category": "andre"
-  },
-  {
-    "date": "2026-10-13",
+    "date": "2027-01-19",
     "time": "18:00",
     "municipality": "elverum",
     "committee": "Kommunestyrekomité for utdanning",
-    "category": "kst"
+    "category": "kst",
+    "day": "Tirsdag"
   },
   {
-    "date": "2026-10-14",
-    "time": "09:00",
+    "date": "2027-01-20",
+    "time": "08:30",
+    "municipality": "elverum",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-01-20",
+    "time": "09:30",
     "municipality": "elverum",
     "committee": "Formannskapet",
-    "category": "fsk"
+    "category": "fsk",
+    "day": "Onsdag"
   },
   {
-    "date": "2026-10-16",
-    "time": "09:00",
-    "municipality": "elverum",
-    "committee": "Kontrollutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-10-20",
-    "time": "13:00",
-    "municipality": "elverum",
-    "committee": "Arbeidsmiljøutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-10-22",
-    "time": "09:00",
-    "municipality": "elverum",
-    "committee": "Eldrerådet",
-    "category": "andre"
-  },
-  {
-    "date": "2026-10-22",
-    "time": "12:00",
-    "municipality": "elverum",
-    "committee": "Kommunestyrekomité for vekst og utvikling",
-    "category": "kst"
-  },
-  {
-    "date": "2026-10-22",
-    "time": "14:00",
-    "municipality": "elverum",
-    "committee": "Elverum trafikksikkerhetsutvalg",
-    "category": "andre"
-  },
-  {
-    "date": "2026-10-27",
+    "date": "2027-01-26",
     "time": "13:00",
     "municipality": "elverum",
     "committee": "Kommunestyrekomité for helse og omsorg",
-    "category": "kst"
+    "category": "kst",
+    "day": "Tirsdag"
   },
   {
-    "date": "2026-10-28",
-    "time": "08:30",
-    "municipality": "elverum",
-    "committee": "Administrasjonsutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-10-28",
-    "time": "09:30",
-    "municipality": "elverum",
-    "committee": "Formannskapet",
-    "category": "fsk"
-  },
-  {
-    "date": "2026-11-04",
+    "date": "2027-01-27",
     "time": "19:00",
     "municipality": "elverum",
     "committee": "Kommunestyret",
-    "category": "kst"
+    "category": "kst",
+    "day": "Onsdag"
   },
   {
-    "date": "2026-11-10",
-    "time": "13:00",
-    "municipality": "elverum",
-    "committee": "Rådet for personer med funksjonsnedsettelser",
-    "category": "andre"
-  },
-  {
-    "date": "2026-11-10",
-    "time": "18:00",
-    "municipality": "elverum",
-    "committee": "Kommunestyrekomité for utdanning",
-    "category": "kst"
-  },
-  {
-    "date": "2026-11-11",
-    "time": "09:00",
-    "municipality": "elverum",
-    "committee": "Formannskapet",
-    "category": "fsk"
-  },
-  {
-    "date": "2026-11-12",
-    "time": "09:00",
-    "municipality": "elverum",
-    "committee": "Eldrerådet",
-    "category": "andre"
-  },
-  {
-    "date": "2026-11-18",
-    "time": "12:00",
-    "municipality": "elverum",
-    "committee": "Kommunestyrekomité for vekst og utvikling",
-    "category": "kst"
-  },
-  {
-    "date": "2026-11-18",
-    "time": "14:00",
-    "municipality": "elverum",
-    "committee": "Elverum trafikksikkerhetsutvalg",
-    "category": "andre"
-  },
-  {
-    "date": "2026-11-24",
-    "time": "13:00",
-    "municipality": "elverum",
-    "committee": "Kommunestyrekomité for helse og omsorg",
-    "category": "kst"
-  },
-  {
-    "date": "2026-11-25",
-    "time": "08:30",
-    "municipality": "elverum",
-    "committee": "Administrasjonsutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-11-25",
-    "time": "09:30",
-    "municipality": "elverum",
-    "committee": "Formannskapet",
-    "category": "fsk"
-  },
-  {
-    "date": "2026-11-27",
+    "date": "2027-01-29",
     "time": "09:00",
     "municipality": "elverum",
     "committee": "Kontrollutvalget",
-    "category": "andre"
+    "category": "andre",
+    "day": "Fredag"
   },
   {
-    "date": "2026-11-27",
-    "time": "09:00",
-    "municipality": "elverum",
-    "committee": "Klagenemda",
-    "category": "andre"
-  },
-  {
-    "date": "2026-12-01",
-    "time": "08:00",
-    "municipality": "elverum",
-    "committee": "Viltfaglig utvalg",
-    "category": "utvalg"
-  },
-  {
-    "date": "2026-12-01",
-    "time": "18:00",
-    "municipality": "elverum",
-    "committee": "Kommunestyrekomité for utdanning",
-    "category": "kst"
-  },
-  {
-    "date": "2026-12-08",
-    "time": "13:00",
-    "municipality": "elverum",
-    "committee": "Arbeidsmiljøutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-12-09",
+    "date": "2027-02-10",
     "time": "09:00",
     "municipality": "elverum",
     "committee": "Formannskapet",
-    "category": "fsk"
+    "category": "fsk",
+    "day": "Onsdag"
   },
   {
-    "date": "2026-12-10",
+    "date": "2027-02-16",
+    "time": "18:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for utdanning",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-17",
+    "time": "19:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-02-18",
     "time": "09:00",
     "municipality": "elverum",
     "committee": "Eldrerådet",
-    "category": "andre"
+    "category": "andre",
+    "day": "Torsdag"
   },
   {
-    "date": "2026-12-10",
+    "date": "2027-03-02",
+    "time": "13:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for helse og omsorg",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-03-03",
+    "time": "08:30",
+    "municipality": "elverum",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-03-03",
+    "time": "09:30",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-03-16",
+    "time": "18:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for utdanning",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-03-17",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-03-17",
+    "time": "19:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-19",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-03-30",
+    "time": "13:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for helse og omsorg",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-04-07",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "19:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-04-20",
+    "time": "18:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for utdanning",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "08:30",
+    "municipality": "elverum",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "09:30",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-04-27",
+    "time": "13:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for helse og omsorg",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-05-05",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-05-12",
+    "time": "19:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-05-14",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-05-19",
+    "time": "08:30",
+    "municipality": "elverum",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-05-19",
+    "time": "09:30",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-05-20",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-05-25",
+    "time": "13:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for helse og omsorg",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-06-01",
+    "time": "18:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for utdanning",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-06-02",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-06-09",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-06-11",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-06-15",
+    "time": "13:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for helse og omsorg",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-06-16",
+    "time": "08:30",
+    "municipality": "elverum",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-06-16",
+    "time": "09:30",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-06-16",
+    "time": "19:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-06-17",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-08-18",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-08-25",
+    "time": "19:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-08-31",
+    "time": "13:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for helse og omsorg",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-09-01",
+    "time": "08:30",
+    "municipality": "elverum",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-09-01",
+    "time": "09:30",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-09-02",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-09-07",
+    "time": "18:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyrekomité for utdanning",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-09-10",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-09-15",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-09-29",
+    "time": "08:30",
+    "municipality": "elverum",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-09-29",
+    "time": "09:30",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-10-06",
+    "time": "19:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-10-08",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-10-20",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-10-20",
+    "time": "19:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-10-21",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-10-27",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-11-03",
+    "time": "08:30",
+    "municipality": "elverum",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-11-03",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-11-10",
+    "time": "19:00",
+    "municipality": "elverum",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-11-11",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-11-17",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-11-24",
+    "time": "08:30",
+    "municipality": "elverum",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-11-24",
+    "time": "09:30",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-11-26",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-12-08",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-12-09",
+    "time": "09:00",
+    "municipality": "elverum",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-12-15",
     "time": "12:00",
     "municipality": "elverum",
     "committee": "Kommunestyret",
-    "category": "kst"
-  },
-  {
-    "date": "2026-12-15",
-    "time": "13:00",
-    "municipality": "elverum",
-    "committee": "Rådet for personer med funksjonsnedsettelser",
-    "category": "andre"
-  },
-  {
-    "date": "2026-12-18",
-    "time": "10:00",
-    "municipality": "elverum",
-    "committee": "Kommunestyrekomité for vekst og utvikling",
-    "category": "kst"
-  },
-  {
-    "date": "2026-12-18",
-    "time": "12:00",
-    "municipality": "elverum",
-    "committee": "Elverum trafikksikkerhetsutvalg",
-    "category": "andre"
+    "category": "kst",
+    "day": "Onsdag"
   }
 ]

@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2026-12-21",
+    "time": "09:00",
+    "municipality": "vang",
+    "committee": "Hovudutval for utvikling",
+    "category": "utvalg",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "09:00",
+    "municipality": "vang",
+    "committee": "Administrasjonsutvalet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "09:00",
+    "municipality": "vang",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-01-25",
+    "time": "09:30",
+    "municipality": "vang",
+    "committee": "Ungdomsrådet",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-01-26",
+    "time": "09:00",
+    "municipality": "vang",
+    "committee": "Hovudutval for utvikling",
+    "category": "utvalg",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "09:00",
+    "municipality": "vang",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-09",
+    "time": "10:00",
+    "municipality": "vang",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-11",
+    "time": "09:30",
+    "municipality": "vang",
+    "committee": "Arbeidsmiljøutvalet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-16",
+    "time": "09:00",
+    "municipality": "vang",
+    "committee": "Råd for menneske med nedsett funksjonsevne",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-18",
+    "time": "09:00",
+    "municipality": "vang",
+    "committee": "Valstyret",
+    "category": "andre",
+    "day": "Torsdag"
+  }
+]

@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "date": "2027-01-26",
+    "time": "16:00",
+    "municipality": "hamar",
+    "committee": "Ungdomsrådet",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-24",
+    "time": "16:00",
+    "municipality": "hamar",
+    "committee": "Ungdomsrådet",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "16:00",
+    "municipality": "hamar",
+    "committee": "Ungdomsrådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-27",
+    "time": "16:00",
+    "municipality": "hamar",
+    "committee": "Ungdomsrådet",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-06-01",
+    "time": "16:00",
+    "municipality": "hamar",
+    "committee": "Ungdomsrådet",
+    "category": "andre",
+    "day": "Tirsdag"
+  }
+]

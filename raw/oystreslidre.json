@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2027-01-20",
+    "time": "13:00",
+    "municipality": "oystreslidre",
+    "committee": "Eldreråd",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-01-20",
+    "time": "13:30",
+    "municipality": "oystreslidre",
+    "committee": "Råd for menneske med nedsatt funksjonsevne",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "08:00",
+    "municipality": "oystreslidre",
+    "committee": "Administrasjonsutval",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "10:00",
+    "municipality": "oystreslidre",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-18",
+    "time": "10:00",
+    "municipality": "oystreslidre",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-03",
+    "time": "12:00",
+    "municipality": "oystreslidre",
+    "committee": "Eldreråd",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "10:00",
+    "municipality": "oystreslidre",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "10:00",
+    "municipality": "oystreslidre",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-14",
+    "time": "10:00",
+    "municipality": "oystreslidre",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-04-21",
+    "time": "10:00",
+    "municipality": "oystreslidre",
+    "committee": "Eldreråd",
+    "category": "andre",
+    "day": "Onsdag"
+  }
+]

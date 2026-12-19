@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2027-01-13",
+    "time": "15:45",
+    "municipality": "alvdal",
+    "committee": "Ungdomsrådet",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-01-21",
+    "time": "09:00",
+    "municipality": "alvdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-01-28",
+    "time": "18:00",
+    "municipality": "alvdal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-11",
+    "time": "09:00",
+    "municipality": "alvdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-25",
+    "time": "18:00",
+    "municipality": "alvdal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-04",
+    "time": "09:00",
+    "municipality": "alvdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-10",
+    "time": "15:45",
+    "municipality": "alvdal",
+    "committee": "Ungdomsrådet",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "18:00",
+    "municipality": "alvdal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "09:00",
+    "municipality": "alvdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "18:00",
+    "municipality": "alvdal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2027-01-21",
+    "time": "09:00",
+    "municipality": "soraurdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-08",
+    "time": "10:00",
+    "municipality": "soraurdal",
+    "committee": "Eldreråd",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-02-08",
+    "time": "13:00",
+    "municipality": "soraurdal",
+    "committee": "Råd for mennesker med nedsatt funksjonsevne",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-02-09",
+    "time": "16:15",
+    "municipality": "soraurdal",
+    "committee": "Ungdomsråd",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-11",
+    "time": "16:00",
+    "municipality": "soraurdal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "09:00",
+    "municipality": "soraurdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "09:00",
+    "municipality": "soraurdal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "16:00",
+    "municipality": "soraurdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-05-10",
+    "time": "10:00",
+    "municipality": "soraurdal",
+    "committee": "Eldreråd",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-05-10",
+    "time": "13:00",
+    "municipality": "soraurdal",
+    "committee": "Råd for mennesker med nedsatt funksjonsevne",
+    "category": "andre",
+    "day": "Mandag"
+  }
+]

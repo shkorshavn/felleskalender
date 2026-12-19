@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2027-01-27",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-02-02",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Kommunalt råd for brukermedvirkning",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Planutvalget",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-11",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-02",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Kommunalt råd for brukermedvirkning",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-03-11",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-20",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Kommunalt råd for brukermedvirkning",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "09:00",
+    "municipality": "nordaurdal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  }
+]

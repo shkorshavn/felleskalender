@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2027-01-21",
+    "time": "09:00",
+    "municipality": "tynset",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-02",
+    "time": "18:00",
+    "municipality": "tynset",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "09:00",
+    "municipality": "tynset",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-18",
+    "time": "09:00",
+    "municipality": "tynset",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-02",
+    "time": "18:00",
+    "municipality": "tynset",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-03-11",
+    "time": "09:00",
+    "municipality": "tynset",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-15",
+    "time": "09:00",
+    "municipality": "tynset",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-26",
+    "time": "17:00",
+    "municipality": "tynset",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-04-27",
+    "time": "09:00",
+    "municipality": "tynset",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-04-27",
+    "time": "13:00",
+    "municipality": "tynset",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Tirsdag"
+  }
+]

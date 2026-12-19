@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2027-01-13",
+    "time": "09:00",
+    "municipality": "eidskog",
+    "committee": "Sakkyndig nemnd for eiendomsskatt",
+    "category": "utvalg",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-01-18",
+    "time": "17:00",
+    "municipality": "eidskog",
+    "committee": "Plan og samfunnsutvalget",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-01-18",
+    "time": "18:00",
+    "municipality": "eidskog",
+    "committee": "Helseutvalget",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-01-25",
+    "time": "13:00",
+    "municipality": "eidskog",
+    "committee": "Funksjonshemmedes råd",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-01-26",
+    "time": "18:30",
+    "municipality": "eidskog",
+    "committee": "Oppvekstutvalget",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-18",
+    "time": "14:00",
+    "municipality": "eidskog",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-22",
+    "time": "14:00",
+    "municipality": "eidskog",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-06-10",
+    "time": "14:00",
+    "municipality": "eidskog",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-08-26",
+    "time": "14:00",
+    "municipality": "eidskog",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-11-11",
+    "time": "14:00",
+    "municipality": "eidskog",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Torsdag"
+  }
+]

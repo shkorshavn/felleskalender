@@ -1,198 +1,442 @@
 [
   {
-    "date": "2026-09-09",
-    "time": "08:30",
-    "municipality": "nordre_land",
-    "committee": "Kontrollutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-09-09",
-    "time": "09:00",
-    "municipality": "nordre_land",
-    "committee": "Ad hoc-utvalg Oppvekst",
-    "category": "utvalg"
-  },
-  {
-    "date": "2026-09-10",
-    "time": "16:00",
-    "municipality": "nordre_land",
-    "committee": "Kommunestyret",
-    "category": "kst"
-  },
-  {
-    "date": "2026-09-17",
+    "date": "2027-01-21",
     "time": "10:00",
     "municipality": "nordre_land",
     "committee": "Hovedutvalg for Landbruk, miljø og teknisk",
-    "category": "utvalg"
+    "category": "utvalg",
+    "day": "Torsdag"
   },
   {
-    "date": "2026-09-21",
+    "date": "2027-01-25",
     "time": "09:00",
     "municipality": "nordre_land",
     "committee": "Eldrerådet",
-    "category": "andre"
+    "category": "andre",
+    "day": "Mandag"
   },
   {
-    "date": "2026-09-21",
+    "date": "2027-01-25",
     "time": "09:00",
     "municipality": "nordre_land",
     "committee": "Rådet for mennesker med nedsatt funksjonsevne",
-    "category": "andre"
+    "category": "andre",
+    "day": "Mandag"
   },
   {
-    "date": "2026-09-22",
-    "time": "08:30",
-    "municipality": "nordre_land",
-    "committee": "Administrasjonsutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-09-22",
-    "time": "09:30",
+    "date": "2027-01-26",
+    "time": "14:00",
     "municipality": "nordre_land",
     "committee": "Formannskapet",
-    "category": "fsk"
+    "category": "fsk",
+    "day": "Tirsdag"
   },
   {
-    "date": "2026-10-01",
+    "date": "2027-01-26",
+    "time": "14:00",
+    "municipality": "nordre_land",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-04",
     "time": "17:30",
     "municipality": "nordre_land",
     "committee": "Kommunestyret",
-    "category": "kst"
+    "category": "kst",
+    "day": "Torsdag"
   },
   {
-    "date": "2026-10-19",
-    "time": "09:00",
+    "date": "2027-02-12",
+    "time": "08:30",
     "municipality": "nordre_land",
-    "committee": "Eldrerådet",
-    "category": "andre"
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Fredag"
   },
   {
-    "date": "2026-10-19",
-    "time": "09:00",
-    "municipality": "nordre_land",
-    "committee": "Rådet for mennesker med nedsatt funksjonsevne",
-    "category": "andre"
-  },
-  {
-    "date": "2026-10-19",
-    "time": "10:00",
-    "municipality": "nordre_land",
-    "committee": "Kirkelig fellesråd",
-    "category": "andre"
-  },
-  {
-    "date": "2026-10-21",
+    "date": "2027-02-18",
     "time": "08:30",
     "municipality": "nordre_land",
     "committee": "Kontrollutvalget",
-    "category": "andre"
+    "category": "andre",
+    "day": "Torsdag"
   },
   {
-    "date": "2026-10-21",
-    "time": "13:00",
-    "municipality": "nordre_land",
-    "committee": "Arbeidsmiljøutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-10-22",
-    "time": "08:30",
-    "municipality": "nordre_land",
-    "committee": "Formannskapet",
-    "category": "fsk"
-  },
-  {
-    "date": "2026-10-29",
+    "date": "2027-03-04",
     "time": "10:00",
     "municipality": "nordre_land",
     "committee": "Hovedutvalg for Landbruk, miljø og teknisk",
-    "category": "utvalg"
+    "category": "utvalg",
+    "day": "Torsdag"
   },
   {
-    "date": "2026-11-03",
-    "time": "08:30",
-    "municipality": "nordre_land",
-    "committee": "Administrasjonsutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-11-03",
-    "time": "09:30",
-    "municipality": "nordre_land",
-    "committee": "Formannskapet",
-    "category": "fsk"
-  },
-  {
-    "date": "2026-11-12",
-    "time": "17:30",
-    "municipality": "nordre_land",
-    "committee": "Kommunestyret",
-    "category": "kst"
-  },
-  {
-    "date": "2026-11-18",
-    "time": "13:00",
-    "municipality": "nordre_land",
-    "committee": "Arbeidsmiljøutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-11-24",
-    "time": "08:30",
-    "municipality": "nordre_land",
-    "committee": "Administrasjonsutvalget",
-    "category": "andre"
-  },
-  {
-    "date": "2026-11-24",
-    "time": "09:30",
-    "municipality": "nordre_land",
-    "committee": "Formannskapet",
-    "category": "fsk"
-  },
-  {
-    "date": "2026-11-26",
-    "time": "10:00",
-    "municipality": "nordre_land",
-    "committee": "Hovedutvalg for Landbruk, miljø og teknisk",
-    "category": "utvalg"
-  },
-  {
-    "date": "2026-11-30",
+    "date": "2027-03-08",
     "time": "09:00",
     "municipality": "nordre_land",
     "committee": "Eldrerådet",
-    "category": "andre"
+    "category": "andre",
+    "day": "Mandag"
   },
   {
-    "date": "2026-11-30",
+    "date": "2027-03-08",
     "time": "09:00",
     "municipality": "nordre_land",
     "committee": "Rådet for mennesker med nedsatt funksjonsevne",
-    "category": "andre"
+    "category": "andre",
+    "day": "Mandag"
   },
   {
-    "date": "2026-12-09",
+    "date": "2027-03-09",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-03-17",
     "time": "08:30",
     "municipality": "nordre_land",
     "committee": "Kontrollutvalget",
-    "category": "andre"
+    "category": "andre",
+    "day": "Onsdag"
   },
   {
-    "date": "2026-12-10",
+    "date": "2027-03-18",
     "time": "17:30",
     "municipality": "nordre_land",
     "committee": "Kommunestyret",
-    "category": "kst"
+    "category": "kst",
+    "day": "Torsdag"
   },
   {
-    "date": "2026-12-14",
+    "date": "2027-04-15",
     "time": "10:00",
     "municipality": "nordre_land",
-    "committee": "Kirkelig fellesråd",
-    "category": "andre"
+    "committee": "Hovedutvalg for Landbruk, miljø og teknisk",
+    "category": "utvalg",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-20",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-04-20",
+    "time": "09:30",
+    "municipality": "nordre_land",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "17:30",
+    "municipality": "nordre_land",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-05-05",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-05-24",
+    "time": "09:00",
+    "municipality": "nordre_land",
+    "committee": "Rådet for mennesker med nedsatt funksjonsevne",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-05-24",
+    "time": "09:00",
+    "municipality": "nordre_land",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-05-25",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-06-03",
+    "time": "17:30",
+    "municipality": "nordre_land",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-06-08",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-06-10",
+    "time": "10:00",
+    "municipality": "nordre_land",
+    "committee": "Hovedutvalg for Landbruk, miljø og teknisk",
+    "category": "utvalg",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-06-15",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-06-15",
+    "time": "09:30",
+    "municipality": "nordre_land",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-06-16",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-06-24",
+    "time": "17:30",
+    "municipality": "nordre_land",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-08-25",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-09-02",
+    "time": "17:30",
+    "municipality": "nordre_land",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-09-12",
+    "time": "14:00",
+    "municipality": "nordre_land",
+    "committee": "Valgstyret",
+    "category": "andre",
+    "day": "Søndag"
+  },
+  {
+    "date": "2027-09-15",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Valgstyret",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-09-16",
+    "time": "10:00",
+    "municipality": "nordre_land",
+    "committee": "Hovedutvalg for Landbruk, miljø og teknisk",
+    "category": "utvalg",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-09-20",
+    "time": "09:00",
+    "municipality": "nordre_land",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-09-20",
+    "time": "09:00",
+    "municipality": "nordre_land",
+    "committee": "Rådet for mennesker med nedsatt funksjonsevne",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-09-21",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-09-21",
+    "time": "09:30",
+    "municipality": "nordre_land",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-09-30",
+    "time": "17:30",
+    "municipality": "nordre_land",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-10-06",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-10-18",
+    "time": "09:00",
+    "municipality": "nordre_land",
+    "committee": "Rådet for mennesker med nedsatt funksjonsevne",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-10-18",
+    "time": "09:00",
+    "municipality": "nordre_land",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-10-19",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-10-21",
+    "time": "17:30",
+    "municipality": "nordre_land",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-10-28",
+    "time": "10:00",
+    "municipality": "nordre_land",
+    "committee": "Hovedutvalg for Landbruk, miljø og teknisk",
+    "category": "utvalg",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-11-02",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-11-02",
+    "time": "09:30",
+    "municipality": "nordre_land",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-11-11",
+    "time": "17:30",
+    "municipality": "nordre_land",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-11-23",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Administrasjonsutvalget",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-11-23",
+    "time": "09:30",
+    "municipality": "nordre_land",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-11-25",
+    "time": "10:00",
+    "municipality": "nordre_land",
+    "committee": "Hovedutvalg for Landbruk, miljø og teknisk",
+    "category": "utvalg",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-11-29",
+    "time": "09:00",
+    "municipality": "nordre_land",
+    "committee": "Eldrerådet",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-11-29",
+    "time": "09:00",
+    "municipality": "nordre_land",
+    "committee": "Rådet for mennesker med nedsatt funksjonsevne",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-12-08",
+    "time": "08:30",
+    "municipality": "nordre_land",
+    "committee": "Kontrollutvalget",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-12-09",
+    "time": "14:00",
+    "municipality": "nordre_land",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
   }
 ]

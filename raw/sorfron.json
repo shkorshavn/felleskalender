@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2027-01-18",
+    "time": "09:00",
+    "municipality": "sorfron",
+    "committee": "Miljø-, areal- og landbruksutvalg",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-01-19",
+    "time": "09:00",
+    "municipality": "sorfron",
+    "committee": "Formannskap",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-01-26",
+    "time": "09:00",
+    "municipality": "sorfron",
+    "committee": "Kommunestyre",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-08",
+    "time": "09:00",
+    "municipality": "sorfron",
+    "committee": "Miljø-, areal- og landbruksutvalg",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-02-08",
+    "time": "13:00",
+    "municipality": "sorfron",
+    "committee": "Ungdomsråd",
+    "category": "andre",
+    "day": "Mandag"
+  },
+  {
+    "date": "2027-02-09",
+    "time": "09:00",
+    "municipality": "sorfron",
+    "committee": "Formannskap",
+    "category": "fsk",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-10",
+    "time": "12:30",
+    "municipality": "sorfron",
+    "committee": "Helse- og oppvekstutvalg",
+    "category": "andre",
+    "day": "Onsdag"
+  },
+  {
+    "date": "2027-02-16",
+    "time": "10:00",
+    "municipality": "sorfron",
+    "committee": "Funksjonsevneråd",
+    "category": "andre",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-16",
+    "time": "18:00",
+    "municipality": "sorfron",
+    "committee": "Kommunestyre",
+    "category": "kst",
+    "day": "Tirsdag"
+  },
+  {
+    "date": "2027-02-18",
+    "time": "09:00",
+    "municipality": "sorfron",
+    "committee": "Eldreråd",
+    "category": "andre",
+    "day": "Torsdag"
+  }
+]

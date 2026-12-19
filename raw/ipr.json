@@ -1,44 +1,82 @@
 [
   {
-    "date": "2026-09-18",
-    "time": "11:30",
-    "municipality": "ipr",
-    "committee": "Gjøvikregionen interkommunale politiske råd - koordineringsutvalg",
-    "category": "ipr"
-  },
-  {
-    "date": "2026-10-23",
-    "time": "11:30",
-    "municipality": "ipr",
-    "committee": "Gjøvikregionen interkommunale politiske råd - koordineringsutvalg",
-    "category": "ipr"
-  },
-  {
-    "date": "2026-10-30",
+    "date": "2027-01-27",
     "time": "08:30",
     "municipality": "ipr",
     "committee": "Gjøvikregionen interkommunale politisk råd - representantskapet",
-    "category": "ipr"
+    "category": "ipr",
+    "day": "Onsdag"
   },
   {
-    "date": "2026-11-20",
+    "date": "2027-02-05",
     "time": "11:30",
     "municipality": "ipr",
     "committee": "Gjøvikregionen interkommunale politiske råd - koordineringsutvalg",
-    "category": "ipr"
+    "category": "andre",
+    "day": "Fredag"
   },
   {
-    "date": "2026-12-11",
+    "date": "2027-02-19",
     "time": "08:30",
     "municipality": "ipr",
     "committee": "Gjøvikregionen interkommunale politisk råd - representantskapet",
-    "category": "ipr"
+    "category": "ipr",
+    "day": "Fredag"
   },
   {
-    "date": "2026-09-30",
-    "time": "08:00",
+    "date": "2027-03-12",
+    "time": "11:30",
     "municipality": "ipr",
-    "committee": "Ordførerens koordineringsutvalg",
-    "category": "ipr"
+    "committee": "Gjøvikregionen interkommunale politiske råd - koordineringsutvalg",
+    "category": "andre",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-03-19",
+    "time": "08:30",
+    "municipality": "ipr",
+    "committee": "Gjøvikregionen interkommunale politisk råd - representantskapet",
+    "category": "ipr",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-04-09",
+    "time": "08:30",
+    "municipality": "ipr",
+    "committee": "Gjøvikregionen interkommunale politisk råd - representantskapet",
+    "category": "ipr",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-04-23",
+    "time": "11:30",
+    "municipality": "ipr",
+    "committee": "Gjøvikregionen interkommunale politiske råd - koordineringsutvalg",
+    "category": "andre",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-05-21",
+    "time": "11:30",
+    "municipality": "ipr",
+    "committee": "Gjøvikregionen interkommunale politiske råd - koordineringsutvalg",
+    "category": "andre",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-06-11",
+    "time": "08:30",
+    "municipality": "ipr",
+    "committee": "Gjøvikregionen interkommunale politisk råd - representantskapet",
+    "category": "ipr",
+    "day": "Fredag"
+  },
+  {
+    "date": "2027-08-27",
+    "time": "08:30",
+    "municipality": "ipr",
+    "committee": "Gjøvikregionen interkommunale politisk råd - representantskapet",
+    "category": "ipr",
+    "day": "Fredag"
   }
 ]

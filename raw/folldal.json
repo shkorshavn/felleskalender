@@ -1,0 +1,82 @@
+[
+  {
+    "date": "2027-01-21",
+    "time": "10:00",
+    "municipality": "folldal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-04",
+    "time": "19:00",
+    "municipality": "folldal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-02-18",
+    "time": "10:00",
+    "municipality": "folldal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-04",
+    "time": "19:00",
+    "municipality": "folldal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-03-18",
+    "time": "10:00",
+    "municipality": "folldal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-08",
+    "time": "19:00",
+    "municipality": "folldal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-04-29",
+    "time": "10:00",
+    "municipality": "folldal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-05-13",
+    "time": "19:00",
+    "municipality": "folldal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-06-03",
+    "time": "10:00",
+    "municipality": "folldal",
+    "committee": "Formannskapet",
+    "category": "fsk",
+    "day": "Torsdag"
+  },
+  {
+    "date": "2027-06-17",
+    "time": "09:00",
+    "municipality": "folldal",
+    "committee": "Kommunestyret",
+    "category": "kst",
+    "day": "Torsdag"
+  }
+]
